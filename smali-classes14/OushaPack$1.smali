@@ -54,6 +54,14 @@
     iget-object v3, p0, LOushaPack$1;->val$ctx:Landroid/content/Context;
 
     .line 88
+    const-string v2, "crossings.tsv"
+
+    const v1, 0xb72
+
+    invoke-static {v0, v2, v1}, LOushaPack;->refreshStalePackFile(Ljava/io/File;Ljava/lang/String;I)Z
+
+    move-result v1
+
     const-string v1, "crossings.tsv"
 
     const-string v2, "rail"
@@ -61,6 +69,14 @@
     invoke-static {v3, v0, v1, v2}, LOushaPack;->loadPackFile(Landroid/content/Context;Ljava/io/File;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 89
+    const-string v2, "schools.tsv"
+
+    const v1, 0x2fab
+
+    invoke-static {v0, v2, v1}, LOushaPack;->refreshStalePackFile(Ljava/io/File;Ljava/lang/String;I)Z
+
+    move-result v1
+
     const-string v1, "schools.tsv"
 
     const-string v2, "school"
@@ -68,6 +84,14 @@
     invoke-static {v3, v0, v1, v2}, LOushaPack;->loadPackFile(Landroid/content/Context;Ljava/io/File;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 90
+    const-string v2, "bumps.tsv"
+
+    const v1, 0x139e
+
+    invoke-static {v0, v2, v1}, LOushaPack;->refreshStalePackFile(Ljava/io/File;Ljava/lang/String;I)Z
+
+    move-result v1
+
     const-string v1, "bumps.tsv"
 
     const-string v2, "bump"
@@ -77,7 +101,7 @@
     .line 91
     const-string v2, "signs.tsv"
 
-    const/16 v1, 0x64
+    const/16 v1, 0x9
 
     invoke-static {v0, v2, v1}, LOushaPack;->refreshStalePackFile(Ljava/io/File;Ljava/lang/String;I)Z
 
@@ -90,6 +114,14 @@
     invoke-static {v3, v0, v1, v2}, LOushaPack;->loadPackFile(Landroid/content/Context;Ljava/io/File;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 92
+    const-string v2, "signals.tsv"
+
+    const v1, 0x19a
+
+    invoke-static {v0, v2, v1}, LOushaPack;->refreshStalePackFile(Ljava/io/File;Ljava/lang/String;I)Z
+
+    move-result v1
+
     const-string v1, "signals.tsv"
 
     const-string v2, "signal"
@@ -97,6 +129,14 @@
     invoke-static {v3, v0, v1, v2}, LOushaPack;->loadPackFile(Landroid/content/Context;Ljava/io/File;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 93
+    const-string v2, "zebra.tsv"
+
+    const v1, 0x270
+
+    invoke-static {v0, v2, v1}, LOushaPack;->refreshStalePackFile(Ljava/io/File;Ljava/lang/String;I)Z
+
+    move-result v1
+
     const-string v1, "zebra.tsv"
 
     const-string v2, "zebra"
@@ -104,6 +144,14 @@
     invoke-static {v3, v0, v1, v2}, LOushaPack;->loadPackFile(Landroid/content/Context;Ljava/io/File;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 93
+    const-string v2, "cameras.tsv"
+
+    const v1, 0x299
+
+    invoke-static {v0, v2, v1}, LOushaPack;->refreshStalePackFile(Ljava/io/File;Ljava/lang/String;I)Z
+
+    move-result v1
+
     const-string v1, "cameras.tsv"
 
     const-string v2, "camera"
@@ -111,6 +159,14 @@
     invoke-static {v3, v0, v1, v2}, LOushaPack;->loadPackFile(Landroid/content/Context;Ljava/io/File;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 93
+    const-string v2, "residential2.tsv"
+
+    const v1, 0x1882
+
+    invoke-static {v0, v2, v1}, LOushaPack;->refreshStalePackFile(Ljava/io/File;Ljava/lang/String;I)Z
+
+    move-result v1
+
     const-string v1, "residential2.tsv"
 
     const-string v2, "residential"

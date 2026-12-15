@@ -65,3 +65,7 @@
 - اختبار تحليل بنفس منطق normRow بعد الإصلاح: crossings 2930/2930، schools 12203/12203، bumps 5022/5022، signals 410/410، zebra 624/624، cameras 665/665، signs 9/9، residential 6274/6274.
 - النسخة: radarbot-2.4.82-fix4.apk، MD5 a0762d93ae6cdb59430c6ffe44f0160d، درايف 1OOr2dI7Fs01b401TECXHEhb3u5EzK-Nr. اختبار التليفون لسه.
 - سهم القيادة التجريبية: لم يُصلح بعد (تنافس GPS حقيقي مع حقن التجربة داخل HERE).
+
+## fix5 (2026-12-15) — باتش GPT
+- تطبيق refreshStalePackFile على كل ملفات التنبيهات قبل التحميل بعتبات عدد السطور الكاملة: crossings 2930، schools 12203، bumps 5022، signs 9، signals 410، zebra 624، cameras 665، residential2 6274. أي ملف خارجي ناقص/قديم يتمسح ويتنسخ من Assets.
+- النسخة: radarbot-2.4.82-fix5.apk، MD5 310c3c129ee7337fda2925079e435ff4. اختبار التليفون لسه.
