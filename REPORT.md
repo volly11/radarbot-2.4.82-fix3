@@ -69,3 +69,10 @@
 ## fix5 (2026-12-15) — باتش GPT
 - تطبيق refreshStalePackFile على كل ملفات التنبيهات قبل التحميل بعتبات عدد السطور الكاملة: crossings 2930، schools 12203، bumps 5022، signs 9، signals 410، zebra 624، cameras 665، residential2 6274. أي ملف خارجي ناقص/قديم يتمسح ويتنسخ من Assets.
 - النسخة: radarbot-2.4.82-fix5.apk، MD5 310c3c129ee7337fda2925079e435ff4. اختبار التليفون لسه.
+
+## fix6 (2026-12-15)
+- fix5 phone test: still no school announcement in demo drive.
+- Suspect: onFix adds entry to sWarned BEFORE shouldPlaySound/cooldown gates; if suppressed once (stock TTS speaking / listening / 2.5s cooldown), entry is marked warned and never retried.
+- Fix: remove entry from sWarned in both suppressed branches so it retries on next fix.
+- No offline/online condition in onFix: announcements are designed for both modes.
+- النسخة: radarbot-2.4.82-fix6.apk، MD5 45c89c0ab56bdf62aa42d298a29ce906. اختبار التليفون لسه.

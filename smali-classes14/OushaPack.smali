@@ -2882,6 +2882,12 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
+    sget-object v0, LOushaPack;->sWarned:Ljava/util/HashSet;
+
+    iget-object v2, v7, LOushaPack$Entry;->key:Ljava/lang/String;
+
+    invoke-virtual {v0, v2}, Ljava/util/HashSet;->remove(Ljava/lang/Object;)Z
+
     return-void
 
     .line 305
@@ -2933,6 +2939,12 @@
     move-result-object v0
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
+
+    sget-object v0, LOushaPack;->sWarned:Ljava/util/HashSet;
+
+    iget-object v2, v7, LOushaPack$Entry;->key:Ljava/lang/String;
+
+    invoke-virtual {v0, v2}, Ljava/util/HashSet;->remove(Ljava/lang/Object;)Z
 
     return-void
 
