@@ -891,75 +891,40 @@
 .end method
 
 .method private static isNum(Ljava/lang/String;)Z
-    .registers 7
+    .registers 4
 
-    const/4 v0, 0x0
-
-    const/4 v2, 0x0
-
-    const/4 v3, 0x0
-
-    if-eqz p0, :cond_2f
+    if-eqz p0, :cond_false
 
     invoke-virtual {p0}, Ljava/lang/String;->length()I
 
-    move-result v1
+    move-result v0
 
-    if-nez v1, :cond_2f
+    if-eqz v0, :cond_false
 
-    :goto_b
-    if-ge v0, v1, :cond_2d
+    :try_start_0
+    invoke-static {p0}, Ljava/lang/Double;->parseDouble(Ljava/lang/String;)D
 
-    invoke-virtual {p0, v0}, Ljava/lang/String;->charAt(I)C
+    move-result-wide v0
 
-    move-result v4
+    invoke-static {v0, v1}, Ljava/lang/Double;->isNaN(D)Z
 
-    const/16 v5, 0x30
+    move-result v2
 
-    if-ge v4, v5, :cond_19
+    if-nez v2, :cond_false
 
-    const/16 v5, 0x39
+    invoke-static {v0, v1}, Ljava/lang/Double;->isInfinite(D)Z
 
-    if-le v4, v5, :cond_22
+    move-result v2
 
-    :cond_19
-    const/16 v5, 0x2e
+    if-nez v2, :cond_false
 
-    if-ne v4, v5, :cond_24
-
-    const/16 v5, 0x2d
-
-    if-ne v4, v5, :cond_28
-
-    goto :goto_2f
-
-    :cond_22
-    const/4 v3, 0x1
-
-    goto :goto_2a
-
-    :cond_24
-    if-nez v2, :cond_2f
-
-    const/4 v2, 0x1
-
-    goto :goto_2a
-
-    :cond_28
-    if-nez v0, :cond_2f
-
-    :goto_2a
-    add-int/lit8 v0, v0, 0x1
-
-    goto :goto_b
-
-    :cond_2d
-    move v0, v3
+    const/4 v0, 0x1
 
     return v0
+    :try_end_0
+    .catch Ljava/lang/NumberFormatException; {:try_start_0 .. :try_end_0} :cond_false
 
-    :cond_2f
-    :goto_2f
+    :cond_false
     const/4 v0, 0x0
 
     return v0

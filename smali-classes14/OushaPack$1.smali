@@ -111,7 +111,7 @@
     invoke-static {v3, v0, v1, v2}, LOushaPack;->loadPackFile(Landroid/content/Context;Ljava/io/File;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 93
-    const-string v1, "residential.tsv"
+    const-string v1, "residential2.tsv"
 
     const-string v2, "residential"
 

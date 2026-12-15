@@ -57,3 +57,11 @@
 - smali-classes14/: تفكيك classes14.dex كامل كما في fix3 (كلاسات Ousha)
 - residential.tsv + warn_residential.mp3
 - الـ APK في Release
+
+## fix4 (2026-12-15) — بعد تقرير GPT
+- GPT وجد السبب الجذري: isNum() معكوسة (أي نص غير فارغ يرجع false) فكل سجلات ملفات الأماكن كانت تُرفض في normRow ولا تدخل sGrid. أنا لم أرها.
+- الإصلاح: إعادة كتابة isNum بـ Double.parseDouble + رفض NaN/Infinity/الفارغ.
+- ملف المنطقة السكنية بصيغة id,lat,lon,name (residential2.tsv، id يبدأ 9000000) واسم جديد حتى لا يمنع الملف الخارجي القديم النسخ.
+- اختبار تحليل بنفس منطق normRow بعد الإصلاح: crossings 2930/2930، schools 12203/12203، bumps 5022/5022، signals 410/410، zebra 624/624، cameras 665/665، signs 9/9، residential 6274/6274.
+- النسخة: radarbot-2.4.82-fix4.apk، MD5 a0762d93ae6cdb59430c6ffe44f0160d، درايف 1OOr2dI7Fs01b401TECXHEhb3u5EzK-Nr. اختبار التليفون لسه.
+- سهم القيادة التجريبية: لم يُصلح بعد (تنافس GPS حقيقي مع حقن التجربة داخل HERE).
